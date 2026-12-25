@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NetWatch-Lite</title>
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-block">
+      <h1>NetWatch-Lite</h1>
+      <span id="subnet-badge" class="subnet-badge">Detecting subnet...</span>
+    </div>
+
+    <div class="summary" aria-label="Network summary">
+      <div class="stat"><strong id="online-count">0</strong><span>Online</span></div>
+      <div class="stat"><strong id="total-count">0</strong><span>Total</span></div>
+      <div class="stat"><strong id="unknown-count">0</strong><span>Unknown</span></div>
+    </div>
+
+    <div class="scan-controls">
+      <span id="last-scan" class="last-scan">Last scan: never</span>
+      <button id="scan-button" type="button">Scan Now</button>
+    </div>
+  </header>
+
+  <div id="error-banner" class="error-banner" role="alert" hidden></div>
+
+  <main class="workspace">
+    <section class="devices-panel" aria-labelledby="devices-heading">
+      <div class="section-heading">
+        <h2 id="devices-heading">Discovered devices</h2>
+        <span id="device-count-label">0 devices</span>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Status</th>
+              <th>IP</th>
+              <th>MAC</th>
+              <th>Hostname / Label</th>
+              <th>Open Ports</th>
+              <th>Known</th>
+            </tr>
+          </thead>
+          <tbody id="devices-body">
+            <tr><td colspan="6" class="empty">Loading devices...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <aside class="events-panel" aria-labelledby="events-heading">
+      <div class="section-heading">
+        <h2 id="events-heading">Recent Events</h2>
+        <span class="live-indicator">Live</span>
+      </div>
+      <div id="events-list" class="events-list">
+        <p class="empty">Loading events...</p>
+      </div>
+    </aside>
+  </main>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>

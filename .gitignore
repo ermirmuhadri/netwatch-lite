@@ -1,0 +1,17 @@
+# SQLite database & WAL files (contains your real network data)
+*.db
+*.db-wal
+*.db-shm
+netwatch.db*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
